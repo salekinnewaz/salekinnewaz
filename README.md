@@ -7,7 +7,10 @@
 *Quality Engineering | Playwright Automation | AI-Assisted QA | Angular & Frontend Contributions | ISTQB® Certified*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-salekin--dev.vercel.app-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://salekin-dev.vercel.app/)
+[![Blog](https://img.shields.io/badge/Blog-Engineering_Notes-0A66C2?style=for-the-badge&logo=hashnode&logoColor=white)](https://salekin-dev.vercel.app/blog)
+[![Resume](https://img.shields.io/badge/Resume-CV-0A66C2?style=for-the-badge&logo=readthedocs&logoColor=white)](https://salekin-dev.vercel.app/resume)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Md_Salekin_Newaz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-salekin-newaz)
+[![dev.to](https://img.shields.io/badge/dev.to-md__salekin__newaz-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/md_salekin_newaz)
 
 </div>
 
@@ -168,6 +171,17 @@ npm install -D playwright-summary-reporter
 
 ---
 
+## 📝 Engineering Notes
+
+I write about the parts of QA that are unglamorous and useful.
+
+- [Building a Zero-Dependency Playwright Summary Reporter](https://salekin-dev.vercel.app/blog/zero-dependency-playwright-summary-reporter)
+- [Playwright Fixtures That Scale Past the First Suite](https://salekin-dev.vercel.app/blog/playwright-fixtures-that-scale)
+- [GitHub Copilot + Azure Boards MCP: Where AI Actually Helps in QA](https://salekin-dev.vercel.app/blog/copilot-and-azure-boards-mcp)
+- [Release Readiness for IoT: Shipping a Maritime Safety Product](https://salekin-dev.vercel.app/blog/norway-iot-release-readiness)
+
+---
+
 ## 🏢 Professional Experience & NDA-Safe Contributions
 
 > *Client codebases are hosted in private repositories under NDA. The following summarises my domain impact without disclosing confidential client or project information.*
@@ -200,5 +214,8 @@ npm install -D playwright-summary-reporter
 Interested in discussing **Quality Engineering, Playwright Test Automation, AI-Assisted QA, or Open-Source Collaboration**? Let's connect:
 
 - 🌐 **Portfolio:** [https://salekin-dev.vercel.app/](https://salekin-dev.vercel.app/)
+- 📝 **Blog:** [https://salekin-dev.vercel.app/blog](https://salekin-dev.vercel.app/blog) — engineering notes on Playwright architecture, AI-assisted QA and release readiness
+- 📄 **Resume:** [https://salekin-dev.vercel.app/resume](https://salekin-dev.vercel.app/resume)
+- ✍️ **dev.to:** [https://dev.to/md_salekin_newaz](https://dev.to/md_salekin_newaz) — syndicated cross-posts of the same articles
 - 💼 **LinkedIn:** [https://www.linkedin.com/in/md-salekin-newaz](https://www.linkedin.com/in/md-salekin-newaz)
 - 🐙 **GitHub:** [https://github.com/salekinnewaz](https://github.com/salekinnewaz)
