@@ -124,7 +124,7 @@ flowchart LR
 
 ### 📊 [`playwright-summary-reporter`](https://github.com/salekinnewaz/playwright-summary-reporter) — *Open-Source Playwright Reporter*
 
-[![npm version](https://img.shields.io/badge/npm-v2.1.0-22c55e?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/playwright-summary-reporter)
+[![npm version](https://img.shields.io/badge/npm-v2.1.1-22c55e?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/playwright-summary-reporter)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A **zero-dependency Playwright custom reporter** that turns a test run into a clean, readable **Markdown dashboard** — locally and directly into the **GitHub Actions Job Summary** tab.
